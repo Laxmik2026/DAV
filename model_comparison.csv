@@ -1,0 +1,4 @@
+Model,Performance Metric,Score
+Linear Regression,R2 Score,0.808
+Logistic Regression,Accuracy,0.92
+Decision Tree,Accuracy,0.82
